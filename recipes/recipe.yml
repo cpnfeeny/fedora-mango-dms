@@ -35,7 +35,6 @@ modules:
         - qt6ct
         - dgop
         - kitty
-        - atuin
         - neovim
         - wlr-randr
         - xdg-desktop-portal-wlr
