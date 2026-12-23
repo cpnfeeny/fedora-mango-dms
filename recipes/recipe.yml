@@ -20,7 +20,7 @@ modules:
       copr:
         - duxlabs/dms
         #- kaleedtc/mangowm
-        - sdegler/hyprland
+        #- sdegler/hyprland
         - peterwu/rendezvous
     install:
       packages:
@@ -30,12 +30,10 @@ modules:
         - dux-search
         - mangowm
         - quickshell
-        - hypridle
         - matugen
         - qt6ct
         - dgop
         - kitty
-        - atuin
         - neovim
         - wlr-randr
         - xdg-desktop-portal-wlr
