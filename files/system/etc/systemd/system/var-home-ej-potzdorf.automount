@@ -1,0 +1,9 @@
+[Unit]
+Description=Automount Samba Share (potzdorf)
+
+[Automount]
+Where=/var/home/ej/potzdorf
+TimeoutIdleSec=60
+
+[Install]
+WantedBy=multi-user.target

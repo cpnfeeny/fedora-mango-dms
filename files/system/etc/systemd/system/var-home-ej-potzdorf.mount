@@ -1,0 +1,14 @@
+[Unit]
+Description=Samba Share (potzdorf)
+After=network-online.target
+Wants=network-online.target
+
+[Mount]
+What=//10.0.1.119/media
+Where=/var/home/ej/potzdorf
+Type=cifs
+Options=username=nobody,password=,uid=1000,gid=100,file_mode=0664,dir_mode=0775,_netdev
+TimeoutSec=10
+
+[Install]
+WantedBy=multi-user.target
