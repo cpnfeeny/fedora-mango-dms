@@ -80,7 +80,7 @@ modules:
         - greetd.service
         - sshd.service
         - var-home-ej-potzdorf.automount
-      user:
-        enabled:
-          - seed-skel-config.service
+    user:
+      enabled:
+        - seed-skel-config.service
   - type: signing
