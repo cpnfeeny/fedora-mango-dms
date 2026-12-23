@@ -1,0 +1,18 @@
+directory: /var/home/ej/potzdorf/Music/
+library: ~/Music/library.db   # The default library database file to use.
+configs: []
+disabled_plugins: []
+musicbrainz:
+    search_limit: 5
+    data_source_mismatch_penalty: 0.5
+    search_query_ascii: no
+    genres: no
+    genres_tag: genre
+    external_ids:
+        discogs: no
+        bandcamp: no
+        spotify: no
+        deezer: no
+        tidal: no
+    extra_tags: []
+    aliases_as_credits: no
