@@ -50,6 +50,7 @@ modules:
         - nano
         - bibata-cursor-themes
         - wlopm
+        - beets
 
   - type: default-flatpaks
     configurations:
